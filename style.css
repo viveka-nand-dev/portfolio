@@ -1,0 +1,258 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212; /* Dark background for sophistication */
+    color: #e0e0e0;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Navigation */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 160px;
+    height: 100vh;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 0;
+    border-radius: 0 15px 15px 0;
+    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.7);
+    z-index: 1000;
+}
+
+nav a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    background-color: #1f1f1f;
+    color: #ddd;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.8);
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: #6200ea;
+    color: #fff;
+    transform: scale(1.1);
+    outline: none;
+}
+
+/* Main Container */
+main {
+    margin-left: 180px;
+    padding: 40px 60px;
+    max-width: 900px;
+    background-color: #1e1e1e;
+    border-radius: 12px;
+    box-shadow:
+        inset 5px 5px 15px #0a0a0a,
+        inset -5px -5px 15px #2e2e2e;
+}
+
+/* Sections */
+section {
+    margin-top: 50px;
+    margin-bottom: 50px;
+    padding: 20px 30px;
+    background: #2c2c2c;
+    border-radius: 10px;
+    box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+h1, h2, h3 {
+    color: #bb86fc;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-size: 2.8rem;
+    margin-bottom: 4px;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 1.3rem;
+}
+
+p, li {
+    font-size: 1.05rem;
+    color: #ccc;
+}
+
+/* Job & Project Content */
+.job ul,
+.project p {
+    margin-left: 20px;
+    list-style-type: square;
+}
+
+.job li {
+    margin-bottom: 8px;
+}
+
+/* Technical Skills */
+#skills ul {
+    list-style-type: circle;
+    columns: 2;
+    column-gap: 40px;
+}
+
+/* Contact Form */
+#contact form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 30px;
+}
+
+#contact label {
+    font-weight: 600;
+    color: #bbb;
+    margin-bottom: 6px;
+    grid-column: span 2;
+}
+
+#contact input[type="text"],
+#contact input[type="email"],
+#contact textarea {
+    grid-column: span 2;
+    padding: 12px 12px;
+    border-radius: 8px;
+    border: 1.5px solid #444;
+    background-color: #121212;
+    color: #eee;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+    resize: vertical;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+    border-color: #bb86fc;
+    outline: none;
+    box-shadow: 0 0 7px #bb86fcaa;
+}
+
+/* Message textarea adjustment */
+#contact textarea {
+    min-height: 100px;
+}
+
+/* Submit button spanning full width */
+#contact button[type="submit"] {
+    grid-column: span 2;
+    padding: 15px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    background-color: #6200ea;
+    border: none;
+    color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#contact button[type="submit"]:hover,
+#contact button[type="submit"]:focus {
+    background-color: #3700b3;
+    transform: scale(1.05);
+    outline: none;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: #888;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+    nav {
+        width: 100%;
+        height: auto;
+        border-radius: 0;
+        flex-direction: row;
+        padding: 10px 5px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.6);
+        position: fixed;
+        top: 0;
+        left: 0;
+        justify-content: space-evenly;
+    }
+    nav a {
+        height: 50px;
+        width: 50px;
+    }
+    main {
+        margin-left: 0;
+        margin-bottom: 70px;
+        padding: 20px 15px;
+    }
+    #contact form {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Base anchor style */
+a {
+    color: #007BFF;               /* Bright blue for visibility */
+    text-decoration: none;        /* Remove underline */
+    font-weight: 600;             /* Slightly bold for emphasis */
+    transition: color 0.3s ease, background-color 0.3s ease;
+    cursor: pointer;
+}
+
+/* Visited links */
+a:visited {
+    color: #5a5a5a;               /* Dimmer color for visited links */
+}
+
+/* Hover state */
+a:hover,
+a:focus {
+    color: #0056b3;               /* Darker blue on hover/focus */
+    text-decoration: underline;  /* Underline on hover to indicate interactivity */
+    outline: none;                /* Remove default focus outline */
+    background-color: #e9f3ff;   /* Light background highlight on hover */
+    border-radius: 4px;
+}
+
+/* Active link (when clicking) */
+a:active {
+    color: #003f7f;               /* Even darker blue when active */
+    background-color: #c7defa;
+}
+
+/* Optional: focus-visible for accessibility focus ring */
+a:focus-visible {
+    outline: 3px solid #3399ff;  /* Clear visible outline for keyboard users */
+    outline-offset: 2px;
+}
